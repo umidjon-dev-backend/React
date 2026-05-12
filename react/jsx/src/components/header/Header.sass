@@ -1,0 +1,57 @@
+.light-mode-header
+    background: #eee
+    color: black
+
+    button
+        color: black
+
+        &:hover
+            background: #aaa
+            color: black
+
+.dark-mode-header
+    background: #333
+    color: white
+
+    button
+        background: #333
+        color: white
+
+        &:hover
+            background: #777
+    
+.header
+    position: fixed
+    top: 0
+    left: 50%
+    transform: translate(-50%, 0)
+    width: 100%
+    padding: 2rem
+    box-shadow: 0 0 0.6rem black
+    display: flex
+    z-index: 9999999999999999
+    align-items: center
+    justify-content: space-between
+    transition: all 0.3s ease
+
+    .davinchi
+        grid-template-columns: 1fr
+        gap: 0
+
+    div
+        display: grid
+        grid-template-columns: 1fr 1fr
+        gap: 4rem
+
+        h1
+            cursor: pointer
+
+        button
+            transform: scale(1.75)
+            padding: 0.5rem 1rem
+            border-radius: 0.8rem
+
+.mode
+    background-repeat: no-repeat !important
+    background-size: cover !important
+    background-image: url(./../../assets/mode.png) !important

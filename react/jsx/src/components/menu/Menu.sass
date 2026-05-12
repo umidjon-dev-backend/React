@@ -1,0 +1,31 @@
+.light-nav
+    background: #eee
+    color: black
+
+.dark-nav
+    background: #333
+    color: snow
+
+.nav
+    max-width: 5rem
+    height: 100%
+    position: fixed
+    top: 0
+    left: 0
+    display: flex
+    align-items: center
+    justify-items: center
+    box-shadow: 0 0 10px solid #000
+
+    .links
+        display: grid
+        grid-template-columns: 1fr 1fr 1fr 1fr
+        gap: 4rem
+        width: 100%
+        transform: rotate(90deg)
+
+        a
+            color: gray
+
+            &:hover
+                color: #eee
